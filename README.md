@@ -1,0 +1,2 @@
+# Pegatina
+Sticker
